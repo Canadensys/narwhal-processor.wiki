@@ -3,8 +3,7 @@ This basic processor will only parse date where an exact result can be found.
 
 **Note** : For dates that only contain numbers, those 3 separators are supported : dash(-), slash(/) and dot(.).
 
-##Supported Gregorian big-endian(Year-Month-Day)
-ISO 8601 date:
+##Supported Gregorian big-endian(Year-Month-Day) including some [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601)
 * 1987-06-03 (1987-6-3)
 * 1987-06 (1987-6)
 * 1987
@@ -25,3 +24,21 @@ ISO 8601 date:
 
 \* If it's not possible to clearly identify the day and the month (like 11-10-2012) the date will not be parsed.
 
+##Usage
+Here is a very basic example using the mock object MockRawOccurrenceModel and MockOccurrenceModel.
+```java
+//initialize the processor with the matching field name inside the model. //eventStartYear,eventStartMonth,eventStartDay are Integer
+DataProcessor dateProcessor = new DateProcessor("eventDate", "eventStartYear", "eventStartMonth", "eventStartDay");
+		
+MockRawOccurrenceModel mockRawModel = new MockRawOccurrenceModel();
+MockOccurrenceModel mockModel = new MockOccurrenceModel();
+//Set the date as string
+mockRawModel.setEventDate("2010-06-30");
+dateProcessor.processBean(mockRawModel, mockModel, null, null);
+
+System.out.print(mockModel.getEventStartYear() + ",");
+System.out.print(mockModel.getEventStartMonth() + ",");
+System.out.print(mockModel.getEventStartDay());
+
+//prints 2010,6,30
+```
