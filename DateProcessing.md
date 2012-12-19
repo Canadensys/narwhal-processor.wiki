@@ -1,5 +1,5 @@
 Dates and partial dates are processed using the [JSR-310](http://threeten.sourceforge.net/) library.
-This basic processor will only parse date where an exact result can be found.
+This basic processor will only parse date where an exact(no ambiguity) result can be found. The processor will return the date as 3 separate fields to handle partial dates.
 
 **Note** : For dates that only contain numbers, those 3 separators are supported : dash(-), slash(/) and dot(.).
 
@@ -54,4 +54,18 @@ dateProcessor.processBean(mockRawModel, mockModel, null, pr);
 		
 System.out.print(pr.getErrorList().get(0));
 //prints: The date [2010-30-30] could not be processed.
+```
+
+Another basic example using a partial date
+
+```java
+//...
+mockRawModel.setEventDate("Jun 2009");
+dateProcessor.processBean(mockRawModel, mockModel, null, null);
+
+System.out.print(mockModel.getEventStartYear() + ",");
+System.out.print(mockModel.getEventStartMonth() + ",");
+System.out.print(mockModel.getEventStartDay());
+
+//prints: 2010,6,null
 ```
