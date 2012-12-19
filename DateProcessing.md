@@ -27,7 +27,8 @@ This basic processor will only parse date where an exact result can be found.
 ##Usage
 Here is a very basic example using the mock object MockRawOccurrenceModel and MockOccurrenceModel.
 ```java
-//initialize the processor with the matching field name inside the model. //eventStartYear,eventStartMonth,eventStartDay are Integer
+//initialize the processor with the matching field name inside the model.
+//eventStartYear,eventStartMonth,eventStartDay are Integer
 DataProcessor dateProcessor = new DateProcessor("eventDate", "eventStartYear", "eventStartMonth", "eventStartDay");
 		
 MockRawOccurrenceModel mockRawModel = new MockRawOccurrenceModel();
@@ -40,5 +41,17 @@ System.out.print(mockModel.getEventStartYear() + ",");
 System.out.print(mockModel.getEventStartMonth() + ",");
 System.out.print(mockModel.getEventStartDay());
 
-//prints 2010,6,30
+//prints: 2010,6,30
+```
+
+Another basic example using the ProcessingResult
+```java
+//...
+//set an invalid date
+mockRawModel.setEventDate("2010-30-30");
+ProcessingResult pr = new ProcessingResult();
+dateProcessor.processBean(mockRawModel, mockModel, null, pr);
+		
+System.out.print(pr.getErrorList().get(0));
+//prints: The date [2010-30-30] could not be processed.
 ```
