@@ -3,7 +3,7 @@
 ### Table of contents
 * Processors
  * [Date Processor](https://github.com/Canadensys/narwhal-processor/wiki/DateProcessing)
- * [Country->Continent Processoe](https://github.com/Canadensys/narwhal-processor/wiki/CountryContinentProcessor)
+ * [Country -> Continent Processor](https://github.com/Canadensys/narwhal-processor/wiki/CountryContinentProcessor)
 * [How to Contribute](https://github.com/Canadensys/narwhal-processor/wiki/how-to-contribute)
 * [Design Note](https://github.com/Canadensys/narwhal-processor/wiki/DesignNote)
 
