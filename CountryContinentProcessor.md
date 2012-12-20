@@ -8,7 +8,7 @@ MockOccurrenceModel mockModel = new MockOccurrenceModel();
 
 //set NO (Norway)
 mockRawModel.setCountryISOLetterCode("NO");
-ccProcessor.processBean(mockRawModel, mockModel, null, pr);
+ccProcessor.processBean(mockRawModel, mockModel, null, null);
 		
 System.out.println(mockModel.getContinent());
 //prints : Europe
