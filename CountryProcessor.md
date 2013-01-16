@@ -1,4 +1,4 @@
-Country names are processed using the [gbif-parsers](http://code.google.com/p/gbif-common-resources/) library. It wraps the GBIF library to implement the `DataProcessor` interface and adds Java Bean support.
+Country names are processed using the [gbif-parsers](http://code.google.com/p/gbif-common-resources/) library. This CountryProcessor wraps the GBIF library to implement the `DataProcessor` interface and adds Java Bean support.
 This processor will try to match the country name to a controlled vocabulary list. The country list represents the world as it is today. An historic mapping will be done but, accuracy could differ depending on the country (e.g. USSR -> Russia).
 
 ```java
