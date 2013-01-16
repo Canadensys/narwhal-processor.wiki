@@ -1,5 +1,5 @@
 Country names are processed using the [gbif-parsers](http://code.google.com/p/gbif-common-resources/) library.
-This basic processor will trying to match the country name to a controlled vocabulary list.
+This basic processor will trying to match the country name to a controlled vocabulary list. The country list represents the world as it is today. A historic mapping will be done but, accuracy could differ depending on the country (e.g. USSR -> Russia).
 
 ```java
 DataProcessor dateProcessor = new CountryProcessor();
