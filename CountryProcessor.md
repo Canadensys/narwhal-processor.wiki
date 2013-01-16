@@ -10,5 +10,5 @@ mockRawModel.setCountry("u.s.a");
 ProcessingResult pr = new ProcessingResult();
 dateProcessor.processBean(mockRawModel, mockModel, null, pr);
 System.out.println(mockModel.getCountry());
-//this will print United States
+//prints : United States
 ```
