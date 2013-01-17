@@ -1,0 +1,1 @@
+This processor will standardize the name of a province or state based on a controlled vocabulary list. This list represent the status as it is today. There is no historic data so only the spelling will be standardized.
