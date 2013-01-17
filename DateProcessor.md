@@ -1,5 +1,5 @@
 Dates and partial dates are processed using the [JSR-310](http://threeten.sourceforge.net/) library.
-This basic processor will only parse date where an exact(no ambiguity) result can be found. The processor will return the date as 3 separate fields to handle partial dates.
+This basic processor will only parse dates where an exact result (no ambiguity) can be found. The processor will return the date as 3 separate fields to handle partial dates.
 
 **Note** : For dates that only contain numbers, those 3 separators are supported : dash(-), slash(/) and dot(.).
 
@@ -67,5 +67,5 @@ System.out.print(mockModel.getEventStartYear() + ",");
 System.out.print(mockModel.getEventStartMonth() + ",");
 System.out.print(mockModel.getEventStartDay());
 
-//prints: 2010,6,null
+//prints: 2009,6,null
 ```
