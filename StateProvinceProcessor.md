@@ -1,11 +1,12 @@
-This processor will standardize the name of a province or state based on a controlled vocabulary list associated with a country. This list represents the status as it is today. There is no historic data included. The spelling will be standardized and an historic mapping could be done if there is no ambiguity. "Labrador" can be mapped to "Newfoundland and Labrador" but "Northwest Territories" could not be mapped to "Nunavut".
+This processor will standardize the name of a province or state based on a controlled vocabulary list associated with a country. The state/province list represents the country as it is today. There is no historic data included. The spelling will be standardized and an historic mapping could be done if there is no ambiguity. "Labrador" can be mapped to "Newfoundland and Labrador" but "Northwest Territories" could not be mapped to "Nunavut".
 
 ```java
 DataProcessor spProcessor = new StateProvinceProcessor<CanadaProvince>(Country.CANADA, CanadaProvince.class);
 MockOccurrenceModel mockRawModel = new MockOccurrenceModel();
 MockOccurrenceModel mockModel = new MockOccurrenceModel();
+
 mockRawModel.setStateprovince("Labrador");
 spProcessor.processBean(mockRawModel, mockModel, null, null);
 System.out.println(mockModel.getStateprovince());
-//Prints : Newfoundland and Labrador
+//prints : Newfoundland and Labrador
 ```
