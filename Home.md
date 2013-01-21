@@ -2,6 +2,7 @@
 
 ### Table of contents
 * Processors
+ * [Processor Basic](https://github.com/Canadensys/narwhal-processor/wiki/ProcessorBasics)
  * [Date Processor](https://github.com/Canadensys/narwhal-processor/wiki/DateProcessor)
  * [Country Processor](https://github.com/Canadensys/narwhal-processor/wiki/CountryProcessor)
  * [State/Province Processor](https://github.com/Canadensys/narwhal-processor/wiki/StateProvinceProcessor)
