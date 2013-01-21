@@ -7,3 +7,11 @@ Using a [Pull Request](https://help.github.com/articles/using-pull-requests)
 ## Add dictionary for the states or provinces of your country
 * Make sure to create the `enum` in the [canadensys-core](https://github.com/Canadensys/canadensys-core/wiki/HowToContribute)  prior to the dictionary.
 * Create a file named XX_StateProvinceName.txt where XX is the [ISO 3166-1 alpha 2](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) of the country. This file shall be in the folder https://github.com/Canadensys/narwhal-processor/tree/master/src/main/resources/dictionaries/geography.
+* The structure of the content of the file is simply `NAME	CODE`. `NAME` is a way to write the state or province. This could be in another language or could be a common misspelling. `CODE` is the 2 letters code that was defined in the [canadensys-core](https://github.com/Canadensys/canadensys-core/wiki/HowToContribute).
+* The `NAME` and `CODE` are separated by a tab.
+* Example:
+```
+QUEBEC	QC
+QUÉBEC	QC
+QUEBEK	QC
+```
