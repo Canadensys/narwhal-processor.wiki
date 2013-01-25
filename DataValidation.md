@@ -1,4 +1,4 @@
-All processors must implement a validation method from the `DataProcessor` interface. The validation applied is a non-contextual validation. It means that it will only ensure that the data can be process without errors. Contextual validations are out of the scope of the narwhal-processor. 
+All processors must implement a validation method from the `DataProcessor` interface. The validation applied is a non-contextual validation. It means that it will only ensure that the data can be processed without errors. Contextual validations are out of the scope of the narwhal-processor. 
 
 ##Usage
 Example using validation with multiple processors:
