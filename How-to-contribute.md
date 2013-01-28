@@ -23,7 +23,7 @@ Example:
 QUEBEC	QC
 QUEBEK	QC
 
-TERRE-NEUVE	NL
+TERRENEUVE	NL
 TERRE NEUVE	NL
 ```
 *Note*: Adding `QUÉBEC	QC` would be useless since this case is already covered by `QUEBEC	QC`.
