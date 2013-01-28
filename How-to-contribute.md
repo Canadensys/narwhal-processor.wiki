@@ -1,8 +1,9 @@
-You can contribute to the narwhal-processor in different ways:
+You can contribute to the `narwhal-processor` by [forking](https://help.github.com/articles/fork-a-repo) the repository and submitting a [pull request](https://help.github.com/articles/using-pull-requests) containing your changes.
 
-Using a [Pull Request](https://help.github.com/articles/using-pull-requests)
-* Create a new processor according to the [rules](https://github.com/Canadensys/narwhal-processor/wiki/DesignNote) and including the corresponding unit test.
-* Review current processors
+Things you could do include:
+* Create a new processor according to the [rules](https://github.com/Canadensys/narwhal-processor/wiki/DesignNote) and include the corresponding unit test
+* Review the current processors
+* Add dictionaries (see below)
 
 ## Add dictionary for the states or provinces of your country
 * Make sure to create the `enum` in the [canadensys-core](https://github.com/Canadensys/canadensys-core/wiki/How-to-contribute)  prior to the dictionary.
