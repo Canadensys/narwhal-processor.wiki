@@ -13,6 +13,7 @@ Things you could do include:
 4. Rules:
    * Use **UPPER CASE** for all content
    * Separate `NAME` and `CODE` with a **tab**.
+   * Empty lines are allowed for grouping names
    * Don't use **accents**, as these are ignored during comparison. Letters with accents are replaced by the same letter without accent: `QUÉBEC` -> `QUEBEC`.
    * Don't use **punctuation**, as this is ignored during comparison. Punctuation is removed. This means `PROVINCE D'ANVERS` will become `PROVINCE DANVERS` and `TERRE-NEUVE` will become `TERRENEUVE`. If you want to support both `TERRE-NEUVE` and `TERRE NEUVE`, use 2 lines: `TERRENEUVE` and `TERRE NEUVE`.
 5. Send a [pull request](https://help.github.com/articles/using-pull-requests)
