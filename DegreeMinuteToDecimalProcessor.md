@@ -3,6 +3,8 @@ This processor allows you to process a degree:minute:second coordinate into a de
 ##Supported format
  * 40°26'47"N
  * 40°26′47″N
+ * 40d 26m 47N
+ * 40d 26m 47sN
  * 40:26:47N
  * 40d 26' 47" N
  * 40° 26.7717N
