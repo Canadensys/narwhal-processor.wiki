@@ -16,7 +16,7 @@ DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcesso
 System.out.println(dmtdProcessor.process("40°26′47″N", null));
 //prints: 40.44639
 
-System.out.println(dmtdProcessor.process("74° 0' 21.5022\"W",null));
+System.out.println(dmtdProcessor.process("74° 0' 21.5022\\"W",null));
 //prints: -74.005974
 ```
 Error display:
