@@ -5,12 +5,13 @@ The resulting latitude and longitude are strings and are not validated. It is no
 **Usage
 ```java
 CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
-//process the String 40°26'47"N/74°0'21.5022"W
-String[] coordinates = cpProcessor.process("40°26'47\"N/74°0'21.5022\"W", null);
+//degree, minute, second coordinates
+String[] coordinates = cpProcessor.process("40°26′47″N/74°0′21.5022″W", null);
 System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
-//prints: lat:40°26'47"N , long:74°0'21.5022"W
+//prints: lat:40°26′47″N , long:74°0′21.5022″W
 
+//decimal coordinates
 coordinates = cpProcessor.process("43.6525,-79.381667", null);
-		System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
+System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
 //prints: lat:43.6525 , long:-79.381667
 ```
