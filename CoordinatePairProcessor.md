@@ -1,0 +1,3 @@
+This processor allows to split a coordinate pair string into latitude and longitude parts. The coordinate pair can be either a decimal or a degree/minute/second coordinates. The accepted separators are : coma(,), semicolon(;), slash(/) and tab(\t). For a decimal coordinates the order shall be latitude/longitude. For a degree/minute/second coordinates the order is not important since the cardinal direction will be used to find the proper order.
+
+The resulting latitude and longitude are strings and are not validated. It is not the purpose of this processor to handle single coordinate.
