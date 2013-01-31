@@ -1,3 +1,16 @@
 This processor allows to split a coordinate pair string into latitude and longitude parts. The coordinate pair can be either a decimal or a degree/minute/second coordinates. The accepted separators are : coma(,), semicolon(;), slash(/) and tab(\t). For a decimal coordinates the order shall be latitude/longitude. For a degree/minute/second coordinates the order is not important since the cardinal direction will be used to find the proper order.
 
 The resulting latitude and longitude are strings and are not validated. It is not the purpose of this processor to handle single coordinate.
+
+**Usage
+```java
+CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
+//process the String 40°26'47"N/74°0'21.5022"W
+String[] coordinates = cpProcessor.process("40°26'47\"N/74°0'21.5022\"W", null);
+System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
+//prints: lat:40°26'47"N , long:74°0'21.5022"W
+
+coordinates = cpProcessor.process("43.6525,-79.381667", null);
+		System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
+//prints: lat:43.6525 , long:-79.381667
+```
