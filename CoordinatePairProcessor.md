@@ -2,7 +2,8 @@ This processor allows to split a coordinate pair string into latitude and longit
 
 The resulting latitude and longitude are strings and are not validated. It is not the purpose of this processor to handle single coordinate.
 
-**Usage
+## Usage
+Simple example:
 ```java
 CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
 //degree, minute, second coordinates
@@ -14,4 +15,12 @@ System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , lo
 coordinates = cpProcessor.process("43.6525,-79.381667", null);
 System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
 //prints: lat:43.6525 , long:-79.381667
+```
+Fix coordinates order example:
+```java
+CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
+//degree, minute, second coordinates
+String[] coordinates = cpProcessor.process("74°0′21.5022″W/40°26′47″N", null);
+System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
+//prints: lat:40°26′47″N , long:74°0′21.5022″W
 ```
