@@ -1,8 +1,9 @@
+##CoordinatePair Processor
 This processor splits a coordinate pair string into latitude and longitude members. The coordinate pair can be in either decimal or degree/minute/second form and accepted separators are : coma(,), semicolon(;), slash(/) and tab(\t). For a decimal coordinate pair, the order is assumed to be latitude, longitude. For a degree/minute/second coordinate pair, the order is not important because each member of the pair requires an explicit cardinal direction.
 
 The resultant latitude and longitude are non-validated strings. It is not the purpose of this processor to handle a single coordinate.
 
-## Usage
+### Usage
 Simple example:
 ```java
 CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
