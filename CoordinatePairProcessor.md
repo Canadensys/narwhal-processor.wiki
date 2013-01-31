@@ -24,3 +24,18 @@ String[] coordinates = cpProcessor.process("74°0′21.5022″W/40°26′47″N"
 System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
 //prints: lat:40°26′47″N , long:74°0′21.5022″W
 ```
+
+##Combining with another coordinates processor
+To extract decimal numbers from a coordinate pair, you will need to use 2 processors.
+
+```java
+//declare processors
+CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
+DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcessor();
+
+String[] coordinates = cpProcessor.process("40°26′47″N/74°0′21.5022″W", null);
+Float lat = dmtdProcessor.process(coordinates[CoordinatePairProcessor.LATITUDE], null);
+Float lng = dmtdProcessor.process(coordinates[CoordinatePairProcessor.LONGITUDE], null);
+System.out.println("lat:"+lat + " , long:" + lng);
+//prints: lat:40.44639 , long:-74.005974
+```
