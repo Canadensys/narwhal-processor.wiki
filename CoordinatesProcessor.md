@@ -41,10 +41,10 @@ This processor allows you to process a degree:minute:second coordinate into a de
 Here is an example using the process function of the DegreeMinuteToDecimalProcessor:
 ```java
 DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcessor();
-System.out.println(dmtdProcessor.process("40°26′47″N", null));
+System.out.println(dmtdProcessor.process("40°26′47″N", null).floatValue());
 //prints: 40.44639
 
-System.out.println(dmtdProcessor.process("74° 0′ 21.5022″ W",null));
+System.out.println(dmtdProcessor.process("74° 0′ 21.5022″ W",null).floatValue());
 //prints: -74.005974
 ```
 Error display:
@@ -65,8 +65,8 @@ CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
 DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcessor();
 
 String[] coordinates = cpProcessor.process("40°26′47″N/74°0′21.5022″W", null);
-Float lat = dmtdProcessor.process(coordinates[CoordinatePairProcessor.LATITUDE], null);
-Float lng = dmtdProcessor.process(coordinates[CoordinatePairProcessor.LONGITUDE], null);
+Float lat = dmtdProcessor.process(coordinates[CoordinatePairProcessor.LATITUDE], null).floatValue();
+Float lng = dmtdProcessor.process(coordinates[CoordinatePairProcessor.LONGITUDE], null).floatValue();
 System.out.println("lat:"+lat + " , long:" + lng);
 //prints: lat:40.44639 , long:-74.005974
 ```
