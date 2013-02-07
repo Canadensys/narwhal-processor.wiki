@@ -13,6 +13,7 @@ This basic processor will only parse dates where an exact result (no ambiguity) 
 ##Supported Gregorian little-endian(Day-Month-Year)
 * 3 Jun 1987 (03 Jun 1987)
 * 31-12-2012*
+* 31-XII-2012 (month as Roman numerals)
 
 ##Supported Middle-endian(Month-Day-Year)
 * Jun 3 1987 (Jun 03 1987)
