@@ -1,8 +1,13 @@
 You can contribute to the `narwhal-processor` by [forking](https://help.github.com/articles/fork-a-repo) the repository and submitting a [pull request](https://help.github.com/articles/using-pull-requests) containing your changes.
 
-Things you could do include:
+**No contribution is too small**
+
+Things you can do include:
 * Create a new processor according to the [rules](https://github.com/Canadensys/narwhal-processor/wiki/DesignNote) and include the corresponding unit test
 * Review the current processors
+* Review the documentation
+* Propose new features
+* Report issues
 * Add dictionaries (see below)
 
 ## Add a states or provinces dictionary for your country
