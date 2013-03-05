@@ -9,20 +9,20 @@ Simple example:
 CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
 //degree, minute, second coordinates
 String[] coordinates = cpProcessor.process("40°26′47″N/74°0′21.5022″W", null);
-System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
+System.out.println("lat:"+coordinates[LatLongProcessorHelper.LATITUDE_IDX] + " , long:" + coordinates[LatLongProcessorHelper.LONGITUDE_IDX]);
 //prints: lat:40°26′47″N , long:74°0′21.5022″W
 
 //decimal coordinates
 coordinates = cpProcessor.process("43.6525,-79.381667", null);
-System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
+System.out.println("lat:"+coordinates[LatLongProcessorHelper.LATITUDE_IDX] + " , long:" + coordinates[LatLongProcessorHelper.LONGITUDE_IDX]);
 //prints: lat:43.6525 , long:-79.381667
 ```
 Fix coordinates order example:
 ```java
 CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
 //degree, minute, second coordinates
-String[] coordinates = cpProcessor.process("74°0′21.5022″W/40°26′47″N", null);
-System.out.println("lat:"+coordinates[CoordinatePairProcessor.LATITUDE] + " , long:" + coordinates[CoordinatePairProcessor.LONGITUDE]);
+coordinates = cpProcessor.process("74°0′21.5022″W/40°26′47″N", null);
+System.out.println("lat:"+coordinates[LatLongProcessorHelper.LATITUDE_IDX] + " , long:" + coordinates[LatLongProcessorHelper.LONGITUDE_IDX]);
 //prints: lat:40°26′47″N , long:74°0′21.5022″W
 ```
 ##DegreeMinuteToDecimalProcessor
