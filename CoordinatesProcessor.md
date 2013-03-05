@@ -21,7 +21,7 @@ Fix coordinates order example:
 ```java
 CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
 //degree, minute, second coordinates
-coordinates = cpProcessor.process("74°0′21.5022″W/40°26′47″N", null);
+String[] coordinates = cpProcessor.process("74°0′21.5022″W/40°26′47″N", null);
 System.out.println("lat:"+coordinates[LatLongProcessorHelper.LATITUDE_IDX] + " , long:" + coordinates[LatLongProcessorHelper.LONGITUDE_IDX]);
 //prints: lat:40°26′47″N , long:74°0′21.5022″W
 ```
@@ -41,19 +41,23 @@ This processor allows you to process a degree:minute:second coordinate into a de
 Here is an example using the process function of the DegreeMinuteToDecimalProcessor:
 ```java
 DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcessor();
-System.out.println(dmtdProcessor.process("40°26′47″N", null).floatValue());
+Double[] coordinate = new Double[2];
+dmtdProcessor.process("40°26′47″N","74° 0′ 21.5022″ W",coordinate, null);
+		
+System.out.println(coordinate[LatLongProcessorHelper.LATITUDE_IDX].floatValue());
 //prints: 40.44639
 
-System.out.println(dmtdProcessor.process("74° 0′ 21.5022″ W",null).floatValue());
+System.out.println(coordinate[LatLongProcessorHelper.LONGITUDE_IDX].floatValue());
 //prints: -74.005974
 ```
 Error display:
 ```java
 DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcessor();
+Double[] coordinate = new Double[2];
 ProcessingResult pr = new ProcessingResult();
-dmtdProcessor.process("40°26′47″", pr);
+dmtdProcessor.process("40°26′47″","74° 0′ 21.5022″ W",coordinate, pr);
 System.out.println(pr.getErrorString());
-//prints: No cardinal direction provided in [40°26′47″]
+//prints: No cardinal direction provided in [40°26′47″].
 ```
 
 ##Combining coordinates processor
@@ -64,9 +68,10 @@ To extract decimal numbers from a coordinate pair, you will need to use 2 proces
 CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
 DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcessor();
 
-String[] coordinates = cpProcessor.process("40°26′47″N/74°0′21.5022″W", null);
-Float lat = dmtdProcessor.process(coordinates[CoordinatePairProcessor.LATITUDE], null).floatValue();
-Float lng = dmtdProcessor.process(coordinates[CoordinatePairProcessor.LONGITUDE], null).floatValue();
-System.out.println("lat:"+lat + " , long:" + lng);
+String[] coordinateStr = cpProcessor.process("40°26′47″N/74°0′21.5022″W", null);
+Double[] coordinate = new Double[2];
+
+dmtdProcessor.process(coordinateStr[LatLongProcessorHelper.LATITUDE_IDX],coordinateStr[LatLongProcessorHelper.LONGITUDE_IDX], coordinate, null);
+System.out.println("lat:"+coordinate[LatLongProcessorHelper.LATITUDE_IDX].floatValue() + " , long:" + coordinate[LatLongProcessorHelper.LONGITUDE_IDX].floatValue());
 //prints: lat:40.44639 , long:-74.005974
 ```
