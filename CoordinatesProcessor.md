@@ -41,8 +41,7 @@ This processor allows you to process a degree:minute:second coordinate into a de
 Here is an example using the process function of the DegreeMinuteToDecimalProcessor:
 ```java
 DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcessor();
-Double[] coordinate = new Double[2];
-dmtdProcessor.process("40°26′47″N","74° 0′ 21.5022″ W",coordinate, null);
+Double[] coordinate = dmtdProcessor.process("40°26′47″N","74° 0′ 21.5022″ W", null);
 		
 System.out.println(coordinate[LatLongProcessorHelper.LATITUDE_IDX].floatValue());
 //prints: 40.44639
@@ -53,9 +52,8 @@ System.out.println(coordinate[LatLongProcessorHelper.LONGITUDE_IDX].floatValue()
 Error display:
 ```java
 DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcessor();
-Double[] coordinate = new Double[2];
 ProcessingResult pr = new ProcessingResult();
-dmtdProcessor.process("40°26′47″","74° 0′ 21.5022″ W",coordinate, pr);
+Double[] coordinate = dmtdProcessor.process("40°26′47″","74° 0′ 21.5022″ W", pr);
 System.out.println(pr.getErrorString());
 //prints: No cardinal direction provided in [40°26′47″].
 ```
@@ -69,9 +67,7 @@ CoordinatePairProcessor cpProcessor = new CoordinatePairProcessor();
 DegreeMinuteToDecimalProcessor dmtdProcessor = new DegreeMinuteToDecimalProcessor();
 
 String[] coordinateStr = cpProcessor.process("40°26′47″N/74°0′21.5022″W", null);
-Double[] coordinate = new Double[2];
-
-dmtdProcessor.process(coordinateStr[LatLongProcessorHelper.LATITUDE_IDX],coordinateStr[LatLongProcessorHelper.LONGITUDE_IDX], coordinate, null);
+Double[] coordinate = dmtdProcessor.process(coordinateStr[LatLongProcessorHelper.LATITUDE_IDX],coordinateStr[LatLongProcessorHelper.LONGITUDE_IDX], null);
 System.out.println("lat:"+coordinate[LatLongProcessorHelper.LATITUDE_IDX].floatValue() + " , long:" + coordinate[LatLongProcessorHelper.LONGITUDE_IDX].floatValue());
 //prints: lat:40.44639 , long:-74.005974
 ```
