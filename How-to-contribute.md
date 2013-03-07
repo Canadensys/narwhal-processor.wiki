@@ -25,10 +25,10 @@ Things you can do include:
 
 Example:
 ```
-QUEBEC	QC
-QUEBEK	QC
+QUEBEC	CA-QC
+QUEBEK	CA-QC
 
-TERRENEUVE	NL
-TERRE NEUVE	NL
+TERRENEUVE	CA-NL
+TERRE NEUVE	CA-NL
 ```
-*Note*: Adding `QUÉBEC	QC` would be useless since this case is already covered by `QUEBEC	QC`.
+*Note*: Adding `QUÉBEC	CA-QC` would be useless since this case is already covered by `QUEBEC	CA-QC`.
