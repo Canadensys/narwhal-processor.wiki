@@ -4,7 +4,7 @@ All processors must implement a validation method from the `DataProcessor` inter
 Example using validation with multiple processors:
 ```java
 //register some processors
-List<DataProcessor> allProcessorsList = new ArrayList<DataProcessor>();
+List<AbstractDataProcessor> allProcessorsList = new ArrayList<AbstractDataProcessor>();
 allProcessorsList.add(new CountryProcessor());
 allProcessorsList.add(new DateProcessor("eventDate", "eventStartYear", "eventStartMonth", "eventStartDay"));
 		
@@ -13,7 +13,7 @@ mockRawModel.setCountry("u.s.a");
 mockRawModel.setEventDate("2010-01-02");
 		
 boolean isValid = true;
-for(DataProcessor currProcessor : allProcessorsList){
+for(AbstractDataProcessor currProcessor : allProcessorsList){
 	isValid = isValid && currProcessor.validateBean(mockRawModel,false,null,null);
 }	
 System.out.println("Is valid? " + isValid);
@@ -23,7 +23,7 @@ System.out.println("Is valid? " + isValid);
 Example to display the reason why a value is not valid:
 ```java
 //register some processors
-List<DataProcessor> allProcessorsList = new ArrayList<DataProcessor>();
+List<AbstractDataProcessor> allProcessorsList = new ArrayList<AbstractDataProcessor>();
 allProcessorsList.add(new CountryProcessor());
 allProcessorsList.add(new DateProcessor("eventDate", "eventStartYear", "eventStartMonth", "eventStartDay"));
 		
@@ -33,7 +33,7 @@ mockRawModel.setEventDate("2010-01-A");
 		
 boolean isValid = true;
 ProcessingResult pr = new ProcessingResult();
-for(DataProcessor currProcessor : allProcessorsList){
+for(AbstractDataProcessor currProcessor : allProcessorsList){
 	isValid = isValid && currProcessor.validateBean(mockRawModel,false,null,pr);
 }	
 System.out.println("Is valid? " + isValid + ", Reason : " + pr.getErrorString());
