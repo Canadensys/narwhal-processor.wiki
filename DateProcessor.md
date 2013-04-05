@@ -30,7 +30,7 @@ Here is a very basic example using the mock object MockRawOccurrenceModel and Mo
 ```java
 //initialize the processor with the matching field name inside the model.
 //eventStartYear,eventStartMonth,eventStartDay are Integer
-DataProcessor dateProcessor = new DateProcessor("eventDate", "eventStartYear", "eventStartMonth", "eventStartDay");
+AbstractDataProcessor dateProcessor = new DateProcessor("eventDate", "eventStartYear", "eventStartMonth", "eventStartDay");
 		
 MockRawOccurrenceModel mockRawModel = new MockRawOccurrenceModel();
 MockOccurrenceModel mockModel = new MockOccurrenceModel();
