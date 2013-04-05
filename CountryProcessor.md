@@ -2,7 +2,7 @@ Country names are processed using the [gbif-parsers](http://code.google.com/p/gb
 It will also try to match the country name to a controlled vocabulary list. The country list represents the world as it is today. An historic mapping will be done but, accuracy could differ depending on the country (e.g. USSR -> Russia).
 
 ```java
-DataProcessor dateProcessor = new CountryProcessor();
+AbstractDataProcessor dateProcessor = new CountryProcessor();
 MockOccurrenceModel mockRawModel = new MockOccurrenceModel();
 MockOccurrenceModel mockModel = new MockOccurrenceModel();
 
