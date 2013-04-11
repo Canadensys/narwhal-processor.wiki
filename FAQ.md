@@ -12,3 +12,4 @@ e.g.
 YearMonth ym = YearMonth.of(2012, 2);
 ym.lengthInDays();
 ```
+**Important** : If you plan to query those dates using a date range (e.g. give me all records between May 1st and May 8th) this solution will require an additional mechanism. You will need a way to differentiate a real date range from the ranges created to accommodate partial dates.
