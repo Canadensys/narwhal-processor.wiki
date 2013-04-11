@@ -3,3 +3,12 @@ The narwhal-processor (as of today) only produces precise results. The date 03/1
 
 ## Why not returning a Java Date object in the date processor?
 Simply because the date processor can handle partial dates and the Java Date object is not able to store them (as JDK 7).
+
+## How can I create a date range from a partial date?
+If you can only store complete dates, you might want to create a date range from a date like Jun 2003.
+If you want to create a date range starting with first day of the month and finishing with the last day of the month, you can use JSR-310 YearMonth.
+e.g.
+```
+YearMonth ym = YearMonth.of(2012, 2);
+ym.lengthInDays();
+```
