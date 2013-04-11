@@ -1,2 +1,2 @@
 ## Why the narwhal-processor doesn't accept a date like 03/12/1999?
-This is related to the fact that the narwhal-processor (as today) only gives precise results. The date 03/12/1999 could be the 3th December(little-endian) or the 12th of March(middle-endian). The date processor will eventually include an option to ignore middle-endian dates.
+The narwhal-processor (as of today) only produces precise results. The date 03/12/1999 could be 3-December-1999 (Gregorian little-endian) or 12-March (middle-endian, often used in the United States). The date processor will eventually include an option to ignore middle-endian dates.
