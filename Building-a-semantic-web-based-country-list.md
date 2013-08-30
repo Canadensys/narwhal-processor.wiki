@@ -1,4 +1,4 @@
-_this page contains ideas as a basis for discussion : feedback is needed_
+_this page contains ideas as a basis for discussion : [feedback](https://github.com/Canadensys/narwhal-processor/issues/16) is needed_
 
 ## Building a authoritive country list
 An authoritative list of country names and their alternative renderings in multiple languages can be produced from the Linked Data in [GeoNames](http://www.geonames.org/ontology/documentation.html). Such a list defers maintenance to an external source and can be re-harvested as needs arise.
