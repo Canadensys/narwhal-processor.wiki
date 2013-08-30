@@ -10,7 +10,7 @@ For processing oriented purpose, we need fast access and not rate limit on the d
 Country's Alternate names do not include misspellings. We would need to build and maintain our own mapping. The logical for to handle that seems to be a SKOS using a [hiddenLabel](http://www.w3.org/TR/skos-primer/#sechidden).
 Here is an example of a [Turtle SKOS](http://www.w3.org/TR/skos-primer/) file mapping [geonames](http://www.geonames.org/ontology/documentation.html) country resource to country name misspellings:
 
-```
+```none
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 <http://sws.geonames.org/6251999/>
