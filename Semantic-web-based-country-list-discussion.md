@@ -1,4 +1,4 @@
-Turtle SKOS mapping geonames concept to misspelings
+[Turtle SKOS](http://www.w3.org/TR/skos-primer/) mapping [geonames](http://www.geonames.org/ontology/documentation.html) country resource to country name misspellings:
 
 ```
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
