@@ -1,13 +1,13 @@
-_this page contains ideas and a base for discussion : feeback needed_
+_this page contains ideas as a basis for discussion : feedback is needed_
 
 ## Building a authoritive country list
-An authority list of country names and their alternate names can be automaticly created from geonames linked data. A such approch allow us to have maintened data and the possibility to only get want we need.
+An authoritative list of country names and their alternative renderings in multiple languages can be produced from the Linked Data in [GeoNames](http://www.geonames.org/). Such a list defers maintenance to an external source and can be re-harvested as needs arise.
 
 ## Loading resources locally?
-For processing oriented purpose, we need fast access and not rate limit on the different external resources. So the proposed approach consist of caching the needed RDF locally and create a simple structure in memory for faster access. For country names lookup, we do not want to load the entrire RDF in memory, only the name and the alternate names (in different languages). 
+For efficient processing of locality data of mixed quality, we need access to a low latency, fast service that is not rate limited. We propose the maintenance of a local cache of GeoNames RDF that can be dumped and refreshed. For country name lookups, we do not want to load the entire GeoNames RDF store in memory. Instead, we will limit the memory footprint to country names and their alternate renderings in different languages. 
 
 ## Handling misspellings
-Country's Alternate names do not include misspellings. We would need to build and maintain our own mapping. The logical for to handle that seems to be a SKOS using a [hiddenLabel](http://www.w3.org/TR/skos-primer/#sechidden).
+The RDF cache of country names from GeoNames will not include misspellings. We need to build and maintain our own mapping to enable more robust processing of data of mixed quality. The industry standard for mappings like this appears to be SKOS using a [hiddenLabel](http://www.w3.org/TR/skos-primer/#sechidden).
 Here is an example of a [Turtle SKOS](http://www.w3.org/TR/skos-primer/) file mapping [geonames](http://www.geonames.org/ontology/documentation.html) country resource to country name misspellings:
 
 ```none
