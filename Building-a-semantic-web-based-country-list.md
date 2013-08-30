@@ -18,3 +18,4 @@ Here is an example of a [Turtle SKOS](http://www.w3.org/TR/skos-primer/) file ma
   skos:hiddenLabel "canda";
   skos:hiddenLabel "cananda" .
 ```
+Such a file could be stored in a public version control system allowing the community to validate and contribute to the list.
