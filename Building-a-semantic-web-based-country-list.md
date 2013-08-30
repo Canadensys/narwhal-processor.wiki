@@ -1,3 +1,5 @@
+_this page represent an idea and a base for discussion_
+
 ## Building a authoritive country list
 An authority list of country names and their alternate names can be automaticly created from geonames linked data. A such approch allow us to have maintened data and the possibility to only get want we need.
 
