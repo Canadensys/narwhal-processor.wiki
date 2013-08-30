@@ -1,9 +1,9 @@
 _this page contains ideas as a basis for discussion : feedback is needed_
 
 ## Building a authoritive country list
-An authoritative list of country names and their alternative renderings in multiple languages can be produced from the Linked Data in [GeoNames](http://www.geonames.org/). Such a list defers maintenance to an external source and can be re-harvested as needs arise.
+An authoritative list of country names and their alternative renderings in multiple languages can be produced from the Linked Data in [GeoNames](http://www.geonames.org/ontology/documentation.html). Such a list defers maintenance to an external source and can be re-harvested as needs arise.
 
-## Loading resources locally?
+## Loading resources locally
 For efficient processing of locality data of mixed quality, we need access to a low latency, fast service that is not rate limited. We propose the maintenance of a local cache of GeoNames RDF that can be dumped and refreshed. For country name lookups, we do not want to load the entire GeoNames RDF store in memory. Instead, we will limit the memory footprint to country names and their alternate renderings in different languages. 
 
 ## Handling misspellings
