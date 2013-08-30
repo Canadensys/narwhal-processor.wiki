@@ -1,9 +1,9 @@
-_this page represent an idea and a base for discussion_
+_this page contains ideas and a base for discussion : feeback needed_
 
 ## Building a authoritive country list
 An authority list of country names and their alternate names can be automaticly created from geonames linked data. A such approch allow us to have maintened data and the possibility to only get want we need.
 
-## Why loading it locally?
+## Loading resources locally?
 For processing oriented purpose, we need fast access and not rate limit on the different external resources. So the proposed approach consist of caching the needed RDF locally and create a simple structure in memory for faster access. For country names lookup, we do not want to load the entrire RDF in memory, only the name and the alternate names (in different languages). 
 
 ## Handling misspellings
