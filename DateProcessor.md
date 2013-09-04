@@ -70,3 +70,21 @@ System.out.print(mockModel.getEventStartDay());
 
 //prints: 2009,6,null
 ```
+#DateIntervalProcessor
+Considering the number of different ways to write a date, the current implementation of DateIntervalProcessor is a simplified one that could not be suitable for all scenarios.
+Date intervals are processed using a simple algorithm based on symmetry of the punctuation. In other words, it is taking the symbol in the middle of the provided text and check if we have identical punctuation on both sides. e.g. `1977-08-16/1977-08-20`, we have a slash(/) with 2 dashes (-) at the left and 2 at the right. Considering this algorithm, the resulting start and end dates should not be considered as valid dates but more like date canditates for the provided text. 
+
+Partial dates or interval with notation like 2004-12-02/05 are not yet supported.
+##Usage
+```java
+AbstractDataProcessor dateIntervalProcessor = new DateIntervalProcessor("eventDate", "eventStartDate", "eventEndDate");
+MockRawOccurrenceModel mockRawModel = new MockRawOccurrenceModel();
+MockOccurrenceModel mockModel = new MockOccurrenceModel();
+mockRawModel.setEventDate("1977-08-16/1977-08-20");
+		
+dateIntervalProcessor.processBean(mockRawModel, mockModel, null, null);
+		
+System.out.println(mockModel.getEventStartDate()+","+mockModel.getEventEndDate());
+//prints: 1977-08-16,1977-08-20
+```
+
