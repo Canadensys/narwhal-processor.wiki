@@ -72,7 +72,7 @@ System.out.print(mockModel.getEventStartDay());
 ```
 #DateIntervalProcessor
 Considering the number of different ways to write a date, the current implementation of DateIntervalProcessor is simplified and may not be suitable in all scenarios.
-Date intervals are processed using an algorithm based on the symmetry of a block of text. It checks for identical punctuation on both sides of a unique divider. e.g. `1977-08-16/1977-08-20` has a slash(/) with 2 dashes (-) at the left and 2 at the right. The resultant start and end dates should not be considered valid but more like date candidates within the provided text. 
+Date intervals are processed using an algorithm based on the symmetry of a block of text. It checks for identical punctuation on both sides of a unique divider. e.g. `1977-08-16/1977-08-20` has 2 dashes (-) on either side of a unique slash (/). The resultant start and end dates should not be considered valid but more like date candidates within the provided text. 
 
 Partial dates or interval with notation like 2004-12-02/05 are not yet supported.
 ##Usage
