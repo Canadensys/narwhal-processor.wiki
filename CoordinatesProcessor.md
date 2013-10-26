@@ -1,7 +1,7 @@
 ##Content
 * [CoordinatePair Processor](#cp_proc)
 * [DegreeMinuteToDecimal Processor](#dmsd_proc)
-* [CoordinatePair Processor](#cp_proc)
+* [Combining coordinates processor](#ccp_proc)
 
 
 ## <a name="cp_proc"></a>CoordinatePair Processor
@@ -31,7 +31,7 @@ String[] coordinates = cpProcessor.process("74°0′21.5022″W/40°26′47″N"
 System.out.println("lat:"+coordinates[LatLongProcessorHelper.LATITUDE_IDX] + " , long:" + coordinates[LatLongProcessorHelper.LONGITUDE_IDX]);
 //prints: lat:40°26′47″N , long:74°0′21.5022″W
 ```
-## <a name="dmsd_proc"></a>DegreeMinuteToDecimalProcessor
+## <a name="dmsd_proc"></a>DegreeMinuteToDecimal Processor
 This processor allows you to process a degree:minute:second coordinate into a decimal one.
 
 ###Supported format
@@ -64,7 +64,7 @@ System.out.println(pr.getErrorString());
 //prints: No cardinal direction provided in [40°26′47″].
 ```
 
-##Combining coordinates processor
+## <a name="ccp_proc"></a>Combining coordinates processor
 To extract decimal numbers from a coordinate pair, you will need to use 2 processors.
 
 ```java
