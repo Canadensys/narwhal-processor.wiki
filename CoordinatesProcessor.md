@@ -1,4 +1,10 @@
-##CoordinatePair Processor
+##Content
+* [CoordinatePair Processor](#cp_proc)
+* [DegreeMinuteToDecimal Processor](#dmsd_proc)
+* [CoordinatePair Processor](#cp_proc)
+
+
+## <a name="cp_proc"></a>CoordinatePair Processor
 This processor splits a coordinate pair string into latitude and longitude members. The coordinate pair can be in either decimal or degree/minute/second form and accepted separators are : coma(,), semicolon(;), slash(/) and tab(\t). For a decimal coordinate pair, the order is assumed to be latitude, longitude. For a degree/minute/second coordinate pair, the order is not important because each member of the pair requires an explicit cardinal direction.
 
 The resultant latitude and longitude are non-validated strings. It is not the purpose of this processor to handle a single coordinate. See the DegreeMinuteToDecimalProcessor below.
@@ -25,7 +31,7 @@ String[] coordinates = cpProcessor.process("74°0′21.5022″W/40°26′47″N"
 System.out.println("lat:"+coordinates[LatLongProcessorHelper.LATITUDE_IDX] + " , long:" + coordinates[LatLongProcessorHelper.LONGITUDE_IDX]);
 //prints: lat:40°26′47″N , long:74°0′21.5022″W
 ```
-##DegreeMinuteToDecimalProcessor
+## <a name="dmsd_proc"></a>DegreeMinuteToDecimalProcessor
 This processor allows you to process a degree:minute:second coordinate into a decimal one.
 
 ###Supported format
