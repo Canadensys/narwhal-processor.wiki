@@ -65,14 +65,14 @@ System.out.println(pr.getErrorString());
 ```
 
 ## <a name="ctw_proc"></a>CoordinatesToWGS84 Processor
-In order to use this processor, you need to add GeoTools 10 components:
+In order to use this processor, you need to include some GeoTools 10 dependencies:
 ```
 <dependency>
 	<groupId>org.geotools</groupId>
 	<artifactId>gt-epsg-hsql</artifactId>
 	<version>10.0</version>
 </dependency>
-	<dependency>
+<dependency>
 	<groupId>org.geotools</groupId>
 	<artifactId>gt-main</artifactId>
 	<version>10.0</version>
