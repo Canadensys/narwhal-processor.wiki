@@ -64,24 +64,6 @@ System.out.println(pr.getErrorString());
 //prints: No cardinal direction provided in [40°26′47″].
 ```
 
-## <a name="ctw_proc"></a>CoordinatesToWGS84 Processor
-In order to use this processor, you need to include some GeoTools 10 dependencies:
-```
-<dependency>
-	<groupId>org.geotools</groupId>
-	<artifactId>gt-epsg-hsql</artifactId>
-	<version>10.0</version>
-</dependency>
-<dependency>
-	<groupId>org.geotools</groupId>
-	<artifactId>gt-main</artifactId>
-	<version>10.0</version>
-</dependency>
-```
-```java
-//ToDo
-```
-
 ## <a name="ccp_proc"></a>Combining coordinates processor
 To extract decimal numbers from a coordinate pair, you will need to use 2 processors.
 
