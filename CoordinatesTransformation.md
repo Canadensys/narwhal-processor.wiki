@@ -5,3 +5,22 @@ The transformations are accomplished using GeoTools 10 [JTS API] (http://docs.ge
 The accuracy of processed coordinates depends on the precision of the provided coordinates and the transformation needed. Accuracy can differ from one [CRS](http://en.wikipedia.org/wiki/Spatial_reference_system) to another. You should always test the result to ensure the accuracy is suitable for you.
 
 You can also provide the exact parameters to use with `CRS.parseWKT(String wtk)`.
+
+
+## <a name="ctw_proc"></a>CoordinatesToWGS84 Processor
+In order to use this processor, you need to include some GeoTools 10 dependencies:
+```
+<dependency>
+	<groupId>org.geotools</groupId>
+	<artifactId>gt-epsg-hsql</artifactId>
+	<version>10.0</version>
+</dependency>
+<dependency>
+	<groupId>org.geotools</groupId>
+	<artifactId>gt-main</artifactId>
+	<version>10.0</version>
+</dependency>
+```
+```java
+//ToDo
+```
