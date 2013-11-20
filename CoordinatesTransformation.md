@@ -1,6 +1,7 @@
 -DRAFT-
 
 **This feature should be used with cautious**
+
 The accuracy of processed coordinates depends on the precision of the provided coordinates and the transformation needed. Accuracy can differ from one [CRS](http://en.wikipedia.org/wiki/Spatial_reference_system) to another. You should always test the result to ensure the accuracy is suitable for you.
 
 The transformations are accomplished using GeoTools 10 [JTS API] (http://docs.geotools.org/latest/userguide/library/api/jts.html).
@@ -24,4 +25,5 @@ In order to use this processor, you need to include some GeoTools 10 dependencie
 ```
 
 You can also provide the exact WTK to use with `CRS.parseWKT(String wtk)`.
+
 You should be aware of possible issues with WTK: http://home.gdal.org/projects/opengis/wktproblems.html
