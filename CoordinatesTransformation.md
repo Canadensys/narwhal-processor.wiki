@@ -7,7 +7,7 @@ The accuracy of processed coordinates depends on the precision of the provided c
 The transformations are accomplished using GeoTools 10 [JTS API] (http://docs.geotools.org/latest/userguide/library/api/jts.html).
 
 ## <a name="ctw_proc"></a>CoordinatesToWGS84 Processor
-In order to use this processor, you need to include some GeoTools 10 dependencies:
+In order to use this processor, you need to include some GeoTools 10 dependencies to your project:
 ```
 <dependency>
 	<groupId>org.geotools</groupId>
