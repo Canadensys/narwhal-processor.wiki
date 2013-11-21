@@ -24,6 +24,7 @@ In order to use this processor, you need to include some GeoTools 10 dependencie
 //ToDo
 ```
 
-You can also provide the exact WTK to use with `CRS.parseWKT(String wtk)`.
+You can also provide the exact WTK using GeoTools `CRS.parseWKT(String wtk)`.
 
-You should be aware of possible issues with WTK: http://home.gdal.org/projects/opengis/wktproblems.html
+You should be aware of possible issues with WKT representation: http://home.gdal.org/projects/opengis/wktproblems.html
+WKT related specifications: http://www.opengeospatial.org/standards/ct
