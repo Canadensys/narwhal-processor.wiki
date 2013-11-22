@@ -23,18 +23,18 @@ In order to use this processor, you need to include some GeoTools 10 dependencie
 ```java
 CoordinatesToWGS84Processor ctwProcessor = new CoordinatesToWGS84Processor();
 CoordinateReferenceSystem crs;
-	try {
-		crs = CRS.decode("EPSG:26912");
-		ProcessingResult pr = new ProcessingResult();
-		Double[] coordinates = ctwProcessor.process(548566d,4935158d, crs, pr);
+try {
+	crs = CRS.decode("EPSG:26912");
+	ProcessingResult pr = new ProcessingResult();
+	Double[] coordinates = ctwProcessor.process(548566d,4935158d, crs, pr);
 	
-		System.out.println("lat:"+coordinates[LatLongProcessorHelper.LATITUDE_IDX] + " , long:" + coordinates[LatLongProcessorHelper.LONGITUDE_IDX]);
+	System.out.println("lat:"+coordinates[LatLongProcessorHelper.LATITUDE_IDX] + " , long:" + coordinates[LatLongProcessorHelper.LONGITUDE_IDX]);
 			
-	} catch (NoSuchAuthorityCodeException e) {
-		e.printStackTrace();
-	} catch (FactoryException e) {
-		e.printStackTrace();
-	}
+} catch (NoSuchAuthorityCodeException e) {
+	e.printStackTrace();
+} catch (FactoryException e) {
+	e.printStackTrace();
+}
 ```
 
 ## WKT - Well Known Text representation
