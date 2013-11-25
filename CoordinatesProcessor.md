@@ -1,7 +1,7 @@
 ##Content
 * [CoordinatePair Processor](#cp_proc)
 * [DegreeMinuteToDecimal Processor](#dmsd_proc)
-* [CoordinatesToWGS84 Processor](#ctw_proc)
+* [CoordinatesToWGS84 Processor](https://github.com/Canadensys/narwhal-processor/wiki/CoordinatesTransformation#ctw_proc)
 * [Combining coordinates processor](#ccp_proc)
 
 ## <a name="cp_proc"></a>CoordinatePair Processor
