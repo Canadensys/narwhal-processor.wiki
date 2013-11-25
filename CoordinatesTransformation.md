@@ -1,5 +1,3 @@
--DRAFT-
-
 **This feature should be used with cautious**
 
 The accuracy of processed coordinates depends on the precision of the provided coordinates and the transformation needed. Accuracy can differ from one [CRS](http://en.wikipedia.org/wiki/Spatial_reference_system) to another. You should always test the result to ensure the accuracy is suitable for you.
