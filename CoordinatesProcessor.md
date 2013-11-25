@@ -1,8 +1,9 @@
 ##Content
 * [CoordinatePair Processor](#cp_proc)
 * [DegreeMinuteToDecimal Processor](#dmsd_proc)
-* [CoordinatesToWGS84 Processor](https://github.com/Canadensys/narwhal-processor/wiki/CoordinatesTransformation#ctw_proc)
 * [Combining coordinates processor](#ccp_proc)
+* Coordinates Transformation
+ * [CoordinatesToWGS84 Processor](https://github.com/Canadensys/narwhal-processor/wiki/CoordinatesTransformation#ctw_proc)
 
 ## <a name="cp_proc"></a>CoordinatePair Processor
 This processor splits a coordinate pair string into latitude and longitude members. The coordinate pair can be in either decimal or degree/minute/second form and accepted separators are : coma(,), semicolon(;), slash(/) and tab(\t). For a decimal coordinate pair, the order is assumed to be latitude, longitude. For a degree/minute/second coordinate pair, the order is not important because each member of the pair requires an explicit cardinal direction.
