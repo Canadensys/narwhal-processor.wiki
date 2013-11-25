@@ -24,7 +24,7 @@ In order to use this processor, you need to include some GeoTools 10 dependencie
 CoordinatesToWGS84Processor ctwProcessor = new CoordinatesToWGS84Processor();
 CoordinateReferenceSystem crs;
 try {
-	crs = CRS.decode("EPSG:26912");
+	crs = CRS.decode("EPSG:26912"); //NAD83 / UTM zone 12N
 	ProcessingResult pr = new ProcessingResult();
 	Double[] coordinates = ctwProcessor.process(548566d,4935158d, crs, pr);
 	
@@ -35,10 +35,11 @@ try {
 } catch (FactoryException e) {
 	e.printStackTrace();
 }
+//prints: lat:44.56812235120222 , long:-110.38837721812456
 ```
 
 ## WKT - Well Known Text representation
-You can also provide the exact WTK using GeoTools `CRS.parseWKT(String wtk)`.
+You can also provide the exact WTK using GeoTools `CRS.parseWKT(String wtk)` function.
 
 * You should be aware of possible issues with WKT representation: http://home.gdal.org/projects/opengis/wktproblems.html
 * WKT related specifications: http://www.opengeospatial.org/standards/ct
