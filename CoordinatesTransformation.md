@@ -43,3 +43,8 @@ You can also provide the exact WTK using GeoTools `CRS.parseWKT(String wtk)` fun
 
 * You should be aware of possible issues with WKT representation: http://home.gdal.org/projects/opengis/wktproblems.html
 * WKT related specifications: http://www.opengeospatial.org/standards/ct
+
+
+##EPSG related resources
+* http://www.epsg-registry.org/
+* http://spatialreference.org/ref/epsg/
