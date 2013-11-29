@@ -36,6 +36,8 @@ try {
 //prints: lat:44.56812235120222 , long:-110.38837721812456
 ```
 
+To avoid a possible low-precision results, we do not use `lenient` transformation. This would also be the major cause of "transformation not found" error.
+
 ## WKT - Well Known Text representation
 You can also provide the exact WTK using GeoTools `CRS.parseWKT(String wtk)` function.
 
