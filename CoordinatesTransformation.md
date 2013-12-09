@@ -39,7 +39,7 @@ try {
 To avoid a possible low-precision result, we do not use `lenient` transformation. This would also be the major cause of "transformation not found" error.
 
 ## NTv2 Grid Shift
-It's also possible to use a grid shift file (e.g. `.gsb` file) to convert coordinates where a datum shift is required. In most of the cases, a grid shift file will give more accurate results.
+It's also possible to use a grid shift file (e.g. `.gsb` file) to convert coordinates where a datum shift is required. In most of the cases, a grid shift file will give more accurate results. Grid shift files are not available in this project and are distributed by governmental agencies (more [information](http://docs.geoserver.org/latest/en/user/advanced/crshandling/coordtransforms.html#add-grid-shift-transform-files)).
 
 Example:
 
