@@ -43,7 +43,7 @@ It's also possible to use a grid shift file (e.g. `.gsb` file) to convert coordi
 
 Example:
 
-Content of the file "transform_overrides.properties" to go from `EPSG:4609(NAD27(cgq77))` to `EPSG:4326 (WSG84)`.
+Content of the file "transform_overrides.properties" to go from _EPSG:4609(NAD27(cgq77))_ to _EPSG:4326 (WSG84)_.
 `
 4609,4326=PARAM_MT["NTv2", PARAMETER["Latitude and longitude difference file", "CGQ77-98.gsb"]]
 `
