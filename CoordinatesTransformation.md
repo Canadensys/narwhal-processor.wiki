@@ -43,15 +43,16 @@ It's also possible to use a grid shift file (e.g. `.gsb` file) to convert coordi
 
 Example:
 
-Content of the file "transform_overrides.properties" to go from _EPSG:4609(NAD27(cgq77))_ to _EPSG:4326 (WSG84)_.
+Content of the file "transform_overrides.properties" to go from _EPSG:4609(NAD27(cgq77))_ to _EPSG:4326 (WSG84)_:
 `
-4609,4326=PARAM_MT["NTv2", PARAMETER["Latitude and longitude difference file", "CGQ77-98.gsb"]]
+4609,4326=PARAM_MT["NTv2", PARAMETER["Latitude and longitude difference file", "/CGQ77-98.gsb"]]
 `
 
 ```java
 // Register the transform overrides
 ReferencingFactoryFinder.addAuthorityFactory(new WKTOperationFactory("/transform_overrides.properties"));
-		
+
+//Then, regular usage:	
 CoordinatesToWGS84Processor ctwProcessor = new CoordinatesToWGS84Processor();
 CoordinateReferenceSystem sourceCRS = CRS.decode("EPSG:2032"); //NAD27 / UTM zone 12N
 Double coordinates[] = ctwProcessor.process(612678d,5045656d,sourceCRS, null);
