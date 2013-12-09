@@ -39,10 +39,11 @@ try {
 To avoid a possible low-precision result, we do not use `lenient` transformation. This would also be the major cause of "transformation not found" error.
 
 ## NTv2 Grid Shift
-It's also possible to use a grid shift file (e.g. `.gsb` file) to convert coordinates where a datum shift is required. I most of the cases, a grid shift file will give more accurate results.
+It's also possible to use a grid shift file (e.g. `.gsb` file) to convert coordinates where a datum shift is required. In most of the cases, a grid shift file will give more accurate results.
 
 Example:
-Content of the file "transform_overrides.properties" to go from EPSG:4609(NAD27(cgq77)) to EPSG:4326 (WSG84).
+
+Content of the file "transform_overrides.properties" to go from `EPSG:4609(NAD27(cgq77))` to `EPSG:4326 (WSG84)`.
 `
 4609,4326=PARAM_MT["NTv2", PARAMETER["Latitude and longitude difference file", "CGQ77-98.gsb"]]
 `
