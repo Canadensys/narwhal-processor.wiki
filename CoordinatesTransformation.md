@@ -48,13 +48,13 @@ Content of the file "transform_overrides.properties" to go from _EPSG:4609(NAD27
 4609,4326=PARAM_MT["NTv2", PARAMETER["Latitude and longitude difference file", "CGQ77-98.gsb"]]
 `
 
-Make sure to load the previous file to override the transformation:
+Load the "transform_overrides.properties" to override the transformation:
 ```java
 static {
-// Force XY
-System.setProperty("org.geotools.referencing.forceXY", "true");
- // Register the transform overrides
-ReferencingFactoryFinder.addAuthorityFactory(new WKTOperationFactory("transform_overrides.properties"));
+	// Force XY
+	System.setProperty("org.geotools.referencing.forceXY", "true");
+	// Register the transform overrides
+	ReferencingFactoryFinder.addAuthorityFactory(new WKTOperationFactory("transform_overrides.properties"));
 }
 ```
 
