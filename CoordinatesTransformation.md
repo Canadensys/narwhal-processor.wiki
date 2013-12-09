@@ -48,14 +48,15 @@ Content of the file "transform_overrides.properties" to go from _EPSG:4609(NAD27
 4609,4326=PARAM_MT["NTv2", PARAMETER["Latitude and longitude difference file", "CGQ77-98.gsb"]]
 `
 
-Load the "transform_overrides.properties" to override the transformation:
 ```java
-static {
-	// Force XY
-	System.setProperty("org.geotools.referencing.forceXY", "true");
-	// Register the transform overrides
-	ReferencingFactoryFinder.addAuthorityFactory(new WKTOperationFactory("transform_overrides.properties"));
-}
+// Register the transform overrides
+ReferencingFactoryFinder.addAuthorityFactory(new WKTOperationFactory("/transform_overrides.properties"));
+		
+CoordinatesToWGS84Processor ctwProcessor = new CoordinatesToWGS84Processor();
+CoordinateReferenceSystem sourceCRS = CRS.decode("EPSG:2032"); //NAD27 / UTM zone 12N
+Double coordinates[] = ctwProcessor.process(612678d,5045656d,sourceCRS, null);
+System.out.println("lat:"+coordinates[LatLongProcessorHelper.LATITUDE_IDX] + " , long:" + coordinates[LatLongProcessorHelper.LONGITUDE_IDX]);
+//prints: lat:45.557317296158374 , long:-73.5559174799771
 ```
 
 ## WKT - Well Known Text representation
