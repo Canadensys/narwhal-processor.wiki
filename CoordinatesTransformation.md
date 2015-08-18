@@ -41,7 +41,7 @@ To avoid possible low-precision results, we do not use `lenient` transformation.
 ## NTv2 Grid Shift
 It is also possible to use a grid shift file (e.g. `.gsb` file) to convert coordinates where a datum shift is required. In most cases, a grid shift file will produce more accurate results. Grid shift files are not available in this project but are available from government agencies (more [information](http://docs.geoserver.org/latest/en/user/advanced/crshandling/coordtransforms.html#add-grid-shift-transform-files)).
 
-Canada NTv2 is available under [Open Government Licence] on [GeoGratis](http://open.canada.ca/en/open-government-licence-canada) [](http://geogratis.gc.ca/api/en/nrcan-rncan/ess-sst/b3534942-31ea-59cf-bcc3-f8dc4875081a.html).
+Canada NTv2 is available under [Open Government Licence](http://open.canada.ca/en/open-government-licence-canada) on [GeoGratis](http://geogratis.gc.ca/api/en/nrcan-rncan/ess-sst/b3534942-31ea-59cf-bcc3-f8dc4875081a.html).
 
 Example:
 
